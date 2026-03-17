@@ -1,0 +1,16 @@
+{
+  "lessons": [
+    {
+      "id": "U01-L01",
+      "file": "U01-L01_greetings.json",
+      "title": "Hajimemashite — Meeting People for the First Time",
+      "unit_id": "U01",
+      "unit_title": "Introduction to Japanese",
+      "level": "N5",
+      "type": "vocabulary_and_phrases",
+      "tags": ["greetings", "introductions", "time-of-day", "farewells"],
+      "estimated_minutes": 30,
+      "objective": "Recognize and produce common Japanese greetings for different times of day, introduce yourself by name, and say goodbye naturally in different contexts."
+    }
+  ]
+}

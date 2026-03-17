@@ -1,0 +1,505 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-03-15",
+  "updated_at": "2026-03-15",
+
+  "unit": {
+    "id": "U01",
+    "title": "Introduction to Japanese",
+    "description": "Foundational spoken Japanese — greetings, self-introduction, and basic conversational phrases. No writing systems introduced yet. Focus is on understanding and producing natural spoken language.",
+    "total_lessons": 5
+  },
+
+  "lesson": {
+    "id": "U01-L01",
+    "title": "Hajimemashite — Meeting People for the First Time",
+    "type": "vocabulary_and_phrases",
+    "level": "N5",
+    "position": 1,
+    "tags": ["greetings", "introductions", "time-of-day", "farewells", "social-phrases", "spoken"],
+    "objective": "Recognize and produce common Japanese greetings for different times of day, introduce yourself by name, and say goodbye naturally in different contexts.",
+    "estimated_minutes": 30,
+    "prerequisites": [],
+    "writing_systems_used": ["romaji"],
+    "note_on_writing": "This lesson uses romaji only. Hiragana and katakana will be introduced in Lesson 2. For now, focus entirely on pronunciation, meaning, and when to use each phrase."
+  },
+
+  "content": {
+
+    "introduction": {
+      "text": "Japanese greetings are more context-sensitive than English ones. In English, 'Hi' works at any time of day, with any person, in almost any situation. Japanese doesn't work quite that way.\n\nFirst, time of day matters. Japanese has distinct greetings for morning, afternoon, and evening — and using the wrong one at the wrong time sounds odd, the way saying 'Good morning' to someone at 9pm would in English.\n\nSecond, formality matters enormously. Japanese has formal and casual registers, and most learners are taught the formal versions first. That's what we'll do here. As your Japanese develops, you'll learn when and how to shift into casual speech — but starting formal is always the safe choice.\n\nThird, some greetings are situational in ways that don't map neatly to English. 'Itadakimasu', for example, has no real English equivalent — it's said before eating and carries a sense of gratitude for the food and everyone involved in making it. These cultural layers are part of what makes Japanese interesting.\n\nIn this lesson, you'll learn the most essential greetings — the ones you would need on your very first day in Japan. By the end, you should be able to greet someone at any time of day, introduce yourself by name, respond when someone introduces themselves to you, and say goodbye in a few different ways."
+    },
+
+    "cultural_notes": [
+      {
+        "id": "CN01",
+        "title": "Bowing",
+        "note": "Greetings in Japan are almost always accompanied by a bow. The depth of the bow signals the level of respect — a slight nod for casual situations, a deeper bow for formal ones. As a foreigner, a moderate bow (about 15 degrees) will always be appreciated and appropriate. You don't need to master bowing right away, but knowing it exists helps you understand that the greeting is not just words."
+      },
+      {
+        "id": "CN02",
+        "title": "Ohayou vs Ohayou Gozaimasu",
+        "note": "'Ohayou' (casual) and 'Ohayou gozaimasu' (formal) are both good morning, but the difference matters. You'd say 'Ohayou' to a close friend or family member, and 'Ohayou gozaimasu' to a coworker, teacher, or anyone you want to show respect to. When in doubt, use the formal version — it's never wrong."
+      },
+      {
+        "id": "CN03",
+        "title": "Itadakimasu and Gochisousama",
+        "note": "These two phrases frame every meal in Japan. 'Itadakimasu' is said before eating — it expresses gratitude for the food, the people who prepared it, and the living things that became the meal. 'Gochisousama deshita' is said after finishing — it thanks the host or chef. Even eating alone at home, many Japanese people say both. It reflects a cultural value of mindfulness and appreciation around food that runs very deep."
+      },
+      {
+        "id": "CN04",
+        "title": "Hajimemashite — said only once",
+        "note": "'Hajimemashite' literally means something like 'This is the first time we are meeting.' It is only ever said when meeting someone for the very first time. You would never say it to someone you've met before, even if it's been years. It's a one-time phrase, and that specificity is part of its meaning."
+      },
+      {
+        "id": "CN05",
+        "title": "Yoroshiku Onegaishimasu",
+        "note": "This phrase is difficult to translate because it carries meaning English doesn't package into one phrase. It roughly means 'I look forward to our relationship' or 'Please treat me favorably.' It's said when meeting someone new, starting a new job, asking someone a favor, or beginning any kind of ongoing relationship or collaboration. You'll hear and use this constantly. For now, just know it always follows 'Hajimemashite' in an introduction."
+      }
+    ],
+
+    "phrases": [
+      {
+        "id": "PH001",
+        "category": "time_of_day_greetings",
+        "romaji": "Ohayou gozaimasu",
+        "english": "Good morning (formal)",
+        "casual_variant": "Ohayou",
+        "usage": "Used in the morning, roughly until 10-11am. The formal version is appropriate for coworkers, teachers, and anyone deserving respect.",
+        "new": true
+      },
+      {
+        "id": "PH002",
+        "category": "time_of_day_greetings",
+        "romaji": "Konnichiwa",
+        "english": "Good afternoon / Hello",
+        "casual_variant": "Konnichiwa (same in casual)",
+        "usage": "Used from late morning through early evening. This is the most universally recognized Japanese greeting internationally. In Japan, it's somewhat neutral — not overly formal or casual.",
+        "new": true
+      },
+      {
+        "id": "PH003",
+        "category": "time_of_day_greetings",
+        "romaji": "Konbanwa",
+        "english": "Good evening",
+        "casual_variant": "Konbanwa (same in casual)",
+        "usage": "Used from early evening onward. Equivalent to 'Good evening' — a greeting when you're seeing someone for the first time that day after dark.",
+        "new": true
+      },
+      {
+        "id": "PH004",
+        "category": "introductions",
+        "romaji": "Hajimemashite",
+        "english": "Nice to meet you (first meeting only)",
+        "casual_variant": "Hajimemashite (same)",
+        "usage": "Always the opening phrase when meeting someone for the very first time. Never used with someone you have met before.",
+        "new": true
+      },
+      {
+        "id": "PH005",
+        "category": "introductions",
+        "romaji": "[Namae] to moushimasu",
+        "english": "My name is [Name] (formal)",
+        "casual_variant": "[Namae] desu",
+        "usage": "The formal way to state your name. 'Jorge to moushimasu' = 'My name is Jorge.' The casual version '[Name] desu' is also fine in most situations and easier to remember.",
+        "example": "Jorge to moushimasu",
+        "example_english": "My name is Jorge",
+        "new": true
+      },
+      {
+        "id": "PH006",
+        "category": "introductions",
+        "romaji": "Yoroshiku onegaishimasu",
+        "english": "Pleased to meet you / I look forward to our relationship",
+        "casual_variant": "Yoroshiku",
+        "usage": "Always follows a self-introduction. Carries a sense of 'I hope we get along well' or 'Please take care of me.' One of the most important phrases in Japanese social life.",
+        "new": true
+      },
+      {
+        "id": "PH007",
+        "category": "introductions",
+        "romaji": "Kochira koso yoroshiku onegaishimasu",
+        "english": "The pleasure is mine / Likewise",
+        "casual_variant": "Kochira koso yoroshiku",
+        "usage": "The natural response when someone says 'Yoroshiku onegaishimasu' to you. 'Kochira koso' means 'likewise' or 'on my side too.'",
+        "new": true
+      },
+      {
+        "id": "PH008",
+        "category": "farewells",
+        "romaji": "Sayounara",
+        "english": "Goodbye (final / formal)",
+        "casual_variant": "Bye-bye (borrowed from English, very casual)",
+        "usage": "This is the formal goodbye most learners learn first, but in daily life it actually implies a longer or more final separation — like saying goodbye to a coworker on your last day. For everyday farewells, Japanese people more commonly use the phrases below.",
+        "new": true
+      },
+      {
+        "id": "PH009",
+        "category": "farewells",
+        "romaji": "Ja, mata",
+        "english": "See you later / Well then, until next time",
+        "casual_variant": "Ja ne / Mata ne",
+        "usage": "The most common everyday farewell among friends and people you'll see again. 'Ja' is like 'well then' and 'mata' means 'again.' More natural than Sayounara in most daily situations.",
+        "new": true
+      },
+      {
+        "id": "PH010",
+        "category": "farewells",
+        "romaji": "Oyasumi nasai",
+        "english": "Good night (formal)",
+        "casual_variant": "Oyasumi",
+        "usage": "Said when parting at night or before going to sleep. Not used as a greeting — only as a farewell at the end of the evening.",
+        "new": true
+      },
+      {
+        "id": "PH011",
+        "category": "meal_phrases",
+        "romaji": "Itadakimasu",
+        "english": "Let's eat / Thank you for this food (before eating)",
+        "casual_variant": "Itadakimasu (same)",
+        "usage": "Said before every meal. Expresses gratitude for the food and all who were involved in its preparation. Hands are sometimes placed together as in prayer while saying it.",
+        "new": true
+      },
+      {
+        "id": "PH012",
+        "category": "meal_phrases",
+        "romaji": "Gochisousama deshita",
+        "english": "Thank you for the meal (after eating)",
+        "casual_variant": "Gochisousama",
+        "usage": "Said after finishing a meal. Directed to whoever cooked or hosted. In a restaurant, it's also said to the staff as you leave — a way of thanking them for the experience.",
+        "new": true
+      },
+      {
+        "id": "PH013",
+        "category": "politeness",
+        "romaji": "Arigatou gozaimasu",
+        "english": "Thank you very much (formal)",
+        "casual_variant": "Arigatou",
+        "usage": "The standard formal thank you. 'Arigatou' alone is casual and fine with friends. 'Gozaimasu' adds formality and warmth.",
+        "new": true
+      },
+      {
+        "id": "PH014",
+        "category": "politeness",
+        "romaji": "Sumimasen",
+        "english": "Excuse me / I'm sorry to bother you",
+        "casual_variant": "Sumimasen (same — rarely made more casual)",
+        "usage": "One of the most useful words in Japanese. Used to get someone's attention ('Excuse me, waiter'), to apologize for a minor inconvenience, or to squeeze past someone. More versatile than any single English equivalent.",
+        "new": true
+      },
+      {
+        "id": "PH015",
+        "category": "politeness",
+        "romaji": "Gomen nasai",
+        "english": "I'm sorry (apology)",
+        "casual_variant": "Gomen / Gomen ne",
+        "usage": "A sincere apology. Different from Sumimasen — this is specifically used when you've done something wrong or caused a real inconvenience, not just to get someone's attention.",
+        "new": true
+      }
+    ],
+
+    "vocabulary": [
+      {
+        "id": "V001",
+        "word": "namae",
+        "romaji": "namae",
+        "english": "name",
+        "part_of_speech": "noun",
+        "example_phrase": "Namae wa Jorge desu",
+        "example_english": "My name is Jorge",
+        "new": true
+      },
+      {
+        "id": "V002",
+        "word": "watashi",
+        "romaji": "watashi",
+        "english": "I / me",
+        "part_of_speech": "pronoun",
+        "example_phrase": "Watashi wa Jorge desu",
+        "example_english": "I am Jorge",
+        "new": true
+      },
+      {
+        "id": "V003",
+        "word": "anata",
+        "romaji": "anata",
+        "english": "you",
+        "part_of_speech": "pronoun",
+        "usage_note": "Used less frequently than in English — Japanese often drops the subject when it's clear from context. Overusing 'anata' can sound blunt or even rude depending on context.",
+        "new": true
+      },
+      {
+        "id": "V004",
+        "word": "hai",
+        "romaji": "hai",
+        "english": "yes",
+        "part_of_speech": "interjection",
+        "example_phrase": "Hai, sou desu",
+        "example_english": "Yes, that's right",
+        "new": true
+      },
+      {
+        "id": "V005",
+        "word": "iie",
+        "romaji": "iie",
+        "english": "no",
+        "part_of_speech": "interjection",
+        "usage_note": "Direct negation. Japanese culture tends to avoid blunt 'no' in social settings — you'll often hear softer alternatives — but 'iie' is the straightforward word for no.",
+        "new": true
+      },
+      {
+        "id": "V006",
+        "word": "wakarimasen",
+        "romaji": "wakarimasen",
+        "english": "I don't understand",
+        "part_of_speech": "verb phrase",
+        "usage_note": "Extremely useful as a beginner. Don't be afraid to use it.",
+        "new": true
+      },
+      {
+        "id": "V007",
+        "word": "wakarimasu",
+        "romaji": "wakarimasu",
+        "english": "I understand",
+        "part_of_speech": "verb phrase",
+        "new": true
+      },
+      {
+        "id": "V008",
+        "word": "nihongo",
+        "romaji": "nihongo",
+        "english": "Japanese language",
+        "part_of_speech": "noun",
+        "example_phrase": "Nihongo ga sukoshi wakarimasu",
+        "example_english": "I understand a little Japanese",
+        "new": true
+      },
+      {
+        "id": "V009",
+        "word": "sukoshi",
+        "romaji": "sukoshi",
+        "english": "a little / a small amount",
+        "part_of_speech": "adverb",
+        "example_phrase": "Sukoshi wakarimasu",
+        "example_english": "I understand a little",
+        "new": true
+      },
+      {
+        "id": "V010",
+        "word": "dozo",
+        "romaji": "douzo",
+        "english": "please / go ahead / here you are",
+        "part_of_speech": "interjection",
+        "usage_note": "Used when offering something, inviting someone to proceed, or handing something over. Very common in daily life.",
+        "new": true
+      }
+    ],
+
+    "sample_dialogues": [
+      {
+        "id": "DL01",
+        "title": "Meeting someone for the first time",
+        "lines": [
+          { "speaker": "A", "romaji": "Hajimemashite. Jorge to moushimasu. Yoroshiku onegaishimasu.", "english": "Nice to meet you. My name is Jorge. I look forward to knowing you." },
+          { "speaker": "B", "romaji": "Hajimemashite. Tanaka desu. Kochira koso yoroshiku onegaishimasu.", "english": "Nice to meet you. I'm Tanaka. The pleasure is mine." }
+        ]
+      },
+      {
+        "id": "DL02",
+        "title": "Greeting someone in the morning at work",
+        "lines": [
+          { "speaker": "A", "romaji": "Ohayou gozaimasu.", "english": "Good morning." },
+          { "speaker": "B", "romaji": "Ohayou gozaimasu. Kyou mo yoroshiku onegaishimasu.", "english": "Good morning. I look forward to working with you today as well." }
+        ]
+      },
+      {
+        "id": "DL03",
+        "title": "Leaving at the end of the evening",
+        "lines": [
+          { "speaker": "A", "romaji": "Ja, mata ashita.", "english": "Well then, see you tomorrow." },
+          { "speaker": "B", "romaji": "Hai, oyasumi nasai.", "english": "Yes, good night." }
+        ]
+      },
+      {
+        "id": "DL04",
+        "title": "Before and after a meal",
+        "lines": [
+          { "speaker": "All", "romaji": "Itadakimasu!", "english": "(Before eating) Let's eat / Thank you for this food." },
+          { "speaker": "All", "romaji": "Gochisousama deshita.", "english": "(After eating) Thank you for the wonderful meal." }
+        ]
+      }
+    ]
+  },
+
+  "quiz": {
+    "passing_score": 75,
+    "total_questions": 20,
+    "instructions": "Answer each question to the best of your ability. For translation questions, close approximations count. Take your time — understanding matters more than speed at this stage.",
+    "questions": [
+      {
+        "id": "Q001",
+        "type": "multiple_choice",
+        "prompt": "Which greeting would you use at 8am when arriving at work?",
+        "options": ["Konnichiwa", "Konbanwa", "Ohayou gozaimasu", "Sayounara"],
+        "correct": "Ohayou gozaimasu",
+        "explanation": "Ohayou gozaimasu is the formal morning greeting, appropriate for work settings until roughly mid-morning."
+      },
+      {
+        "id": "Q002",
+        "type": "multiple_choice",
+        "prompt": "You're meeting your Japanese colleague for the very first time. What do you say to open the introduction?",
+        "options": ["Konnichiwa", "Hajimemashite", "Ja, mata", "Sumimasen"],
+        "correct": "Hajimemashite",
+        "explanation": "Hajimemashite is specifically used when meeting someone for the first time — it's the standard opening to any first introduction."
+      },
+      {
+        "id": "Q003",
+        "type": "multiple_choice",
+        "prompt": "After saying 'Hajimemashite' and your name, what phrase do you add to complete the introduction?",
+        "options": ["Gochisousama deshita", "Sayounara", "Yoroshiku onegaishimasu", "Itadakimasu"],
+        "correct": "Yoroshiku onegaishimasu",
+        "explanation": "Yoroshiku onegaishimasu always follows a first introduction — it expresses that you look forward to the relationship."
+      },
+      {
+        "id": "Q004",
+        "type": "translation",
+        "prompt": "Translate into English: 'Konbanwa'",
+        "correct": "Good evening",
+        "acceptable_variants": ["Good evening", "Hello (evening)"],
+        "explanation": "Konbanwa is the greeting used from early evening onward."
+      },
+      {
+        "id": "Q005",
+        "type": "translation",
+        "prompt": "Translate into English: 'Arigatou gozaimasu'",
+        "correct": "Thank you very much",
+        "acceptable_variants": ["Thank you very much", "Thank you (formal)"],
+        "explanation": "Arigatou gozaimasu is the formal way to say thank you. Arigatou alone is the casual version."
+      },
+      {
+        "id": "Q006",
+        "type": "translation",
+        "prompt": "Translate into English: 'Sumimasen'",
+        "correct": "Excuse me",
+        "acceptable_variants": ["Excuse me", "I'm sorry to bother you", "Pardon me"],
+        "explanation": "Sumimasen is used to get attention, apologize for a minor inconvenience, or excuse yourself — much more versatile than any single English equivalent."
+      },
+      {
+        "id": "Q007",
+        "type": "translation",
+        "prompt": "Translate into English: 'Wakarimasen'",
+        "correct": "I don't understand",
+        "acceptable_variants": ["I don't understand", "I don't get it"],
+        "explanation": "Wakarimasen is one of the most useful beginner phrases — don't hesitate to use it."
+      },
+      {
+        "id": "Q008",
+        "type": "multiple_choice",
+        "prompt": "What do you say immediately BEFORE eating a meal in Japan?",
+        "options": ["Gochisousama deshita", "Sumimasen", "Itadakimasu", "Yoroshiku"],
+        "correct": "Itadakimasu",
+        "explanation": "Itadakimasu is said before eating — it expresses gratitude for the food and all who contributed to it."
+      },
+      {
+        "id": "Q009",
+        "type": "multiple_choice",
+        "prompt": "What do you say AFTER finishing a meal?",
+        "options": ["Itadakimasu", "Gochisousama deshita", "Ohayou gozaimasu", "Oyasumi nasai"],
+        "correct": "Gochisousama deshita",
+        "explanation": "Gochisousama deshita is said after eating — thanking whoever prepared or provided the food."
+      },
+      {
+        "id": "Q010",
+        "type": "multiple_choice",
+        "prompt": "You want to say goodbye to a friend you'll see again tomorrow. Which is most natural?",
+        "options": ["Sayounara", "Oyasumi nasai", "Ja, mata", "Gomen nasai"],
+        "correct": "Ja, mata",
+        "explanation": "Ja, mata is the natural everyday farewell when you expect to see someone again. Sayounara implies a longer or more final separation."
+      },
+      {
+        "id": "Q011",
+        "type": "multiple_choice",
+        "prompt": "Someone says 'Yoroshiku onegaishimasu' to you after introducing themselves. What is the natural response?",
+        "options": ["Sumimasen", "Kochira koso yoroshiku onegaishimasu", "Gomen nasai", "Hai, wakarimasen"],
+        "correct": "Kochira koso yoroshiku onegaishimasu",
+        "explanation": "Kochira koso means 'likewise' — it's the standard and natural response to Yoroshiku onegaishimasu."
+      },
+      {
+        "id": "Q012",
+        "type": "fill_in_blank",
+        "prompt": "Complete the self-introduction: 'Hajimemashite. Jorge ___ moushimasu.'",
+        "correct": "to",
+        "explanation": "'To moushimasu' is the formal way to state your name. '[Name] to moushimasu' = 'My name is [Name].'"
+      },
+      {
+        "id": "Q013",
+        "type": "fill_in_blank",
+        "prompt": "Complete the phrase: 'Nihongo ___ sukoshi wakarimasu.' (I understand a little Japanese)",
+        "correct": "ga",
+        "explanation": "'Ga' is the subject marker particle here. The full sentence means 'I understand Japanese a little.'"
+      },
+      {
+        "id": "Q014",
+        "type": "true_false",
+        "prompt": "True or False: 'Sayounara' is the most common everyday farewell used between friends and coworkers in Japan.",
+        "correct": "False",
+        "explanation": "Sayounara actually implies a longer or more final separation. In daily life, 'Ja, mata' or 'Mata ne' are much more common for casual farewells."
+      },
+      {
+        "id": "Q015",
+        "type": "true_false",
+        "prompt": "True or False: 'Hajimemashite' can be used any time you greet someone, even if you've met them before.",
+        "correct": "False",
+        "explanation": "Hajimemashite is only used when meeting someone for the very first time. It literally means 'This is the first time we are meeting.'"
+      },
+      {
+        "id": "Q016",
+        "type": "multiple_choice",
+        "prompt": "What is the Japanese word for 'I / me'?",
+        "options": ["Anata", "Watashi", "Namae", "Hai"],
+        "correct": "Watashi",
+        "explanation": "Watashi is the standard first-person pronoun meaning 'I' or 'me.'"
+      },
+      {
+        "id": "Q017",
+        "type": "multiple_choice",
+        "prompt": "Which phrase would you use to say 'Good night' when parting at the end of the evening?",
+        "options": ["Konbanwa", "Ja, mata", "Ohayou gozaimasu", "Oyasumi nasai"],
+        "correct": "Oyasumi nasai",
+        "explanation": "Oyasumi nasai is the farewell used at the end of the night or before sleep. Konbanwa is a greeting, not a farewell."
+      },
+      {
+        "id": "Q018",
+        "type": "translation",
+        "prompt": "How would you say 'My name is [your name]' in casual Japanese?",
+        "correct": "[Name] desu",
+        "acceptable_variants": ["[Name] desu", "Watashi wa [Name] desu"],
+        "explanation": "The casual self-introduction is simply '[Name] desu.' The formal version is '[Name] to moushimasu.'"
+      },
+      {
+        "id": "Q019",
+        "type": "scenario",
+        "prompt": "You accidentally bump into someone on the street. What do you say?",
+        "options": ["Arigatou gozaimasu", "Sumimasen", "Gochisousama deshita", "Konnichiwa"],
+        "correct": "Sumimasen",
+        "explanation": "Sumimasen is the natural response for minor accidental inconveniences — bumping into someone, stepping in front of someone, etc."
+      },
+      {
+        "id": "Q020",
+        "type": "scenario",
+        "prompt": "You're at dinner with a Japanese family. The food is placed on the table and everyone is ready to eat. What do you say?",
+        "options": ["Gochisousama deshita", "Yoroshiku onegaishimasu", "Itadakimasu", "Sumimasen"],
+        "correct": "Itadakimasu",
+        "explanation": "Itadakimasu is said before eating — it's one of the most culturally important phrases in Japanese daily life."
+      }
+    ]
+  },
+
+  "review_items": [],
+
+  "next_lesson_preview": {
+    "id": "U01-L02",
+    "title": "Hiragana — The First Writing System",
+    "teaser": "Now that you can speak and recognize basic greetings, it's time to start reading. Hiragana is the foundational Japanese syllabary — 46 characters that represent every sound in the language. Once you know hiragana, you can read a significant portion of written Japanese."
+  }
+}
